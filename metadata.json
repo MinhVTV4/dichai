@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Firebase AI Logic MVP3",
+  "description": "A simple UI to test the Gemini Developer API using the Firebase AI SDK.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
